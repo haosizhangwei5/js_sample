@@ -1,0 +1,20 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid rgb(139, 142, 139);
+}
+
+#header>th {
+  background-color: rgb(202, 235, 202);
+  border: 1px solid rgb(139, 142, 139);
+  border-top: 2px solid rgb(139, 142, 139);
+  border-bottom: 2px solid rgb(139, 142, 139);
+}
+
+tr:nth-child(even) {
+  background-color: rgb(246, 240, 216);
+}
+
+tr td {
+    border: 1px solid rgb(139, 142, 139);
+}
